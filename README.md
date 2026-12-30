@@ -24,7 +24,7 @@ Soy estudiante de Medicina en la Universidad de la República, Uruguay. No soy p
 <td width="50%" valign="top"><a href="https://proviuy.github.io/conga/"><img width="410" src="assets/conga.svg" alt="Conga: El marcador digital para jugar a la Conga."></a><br><a href="https://github.com/Proviuy/conga">Ver código</a> · <a href="https://github.com/Proviuy/conga/stargazers"><img alt="Estrellas de Conga" src="https://img.shields.io/github/stars/Proviuy/conga?style=flat-square&amp;label=Stars&amp;color=343434&amp;labelColor=171717"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="https://github.com/Proviuy/downly"><img width="410" src="assets/downly.svg" alt="Downly: Un descargador de videos para todas tus plataformas."></a><br><a href="https://github.com/Proviuy/downly">Ver código</a> · <a href="https://github.com/Proviuy/downly/stargazers"><img alt="Estrellas de Downly" src="https://img.shields.io/github/stars/Proviuy/downly?style=flat-square&amp;label=Stars&amp;color=343434&amp;labelColor=171717"></a></td>
+<td width="50%" valign="top"><a href="https://proviuy.github.io/downly/"><img width="410" src="assets/downly.svg" alt="Downly: Un descargador de videos para todas tus plataformas."></a><br><a href="https://github.com/Proviuy/downly">Ver código</a> · <a href="https://github.com/Proviuy/downly/stargazers"><img alt="Estrellas de Downly" src="https://img.shields.io/github/stars/Proviuy/downly?style=flat-square&amp;label=Stars&amp;color=343434&amp;labelColor=171717"></a></td>
 <td width="50%"></td>
 </tr>
 </table>
